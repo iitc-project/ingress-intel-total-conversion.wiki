@@ -24,7 +24,7 @@ IITC can be [[extended with the use of plugins|Plugins]], so have a look at thos
 
 ### [[I want to help.|How-can-I-help?]]
 
-### [[See all pages in this wiki.|https://github.com/breunigs/ingress-intel-total-conversion/wiki/_pages]]
+### [[See all pages in this wiki.|https://github.com/jonatkins/ingress-intel-total-conversion/wiki/_pages]]
 
 About this Wiki
 ---------------
