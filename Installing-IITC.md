@@ -1,6 +1,6 @@
 <a name="so github wiki doesn't eat the headline"></a>
 
-[See NEWS.md for detailed changes](https://github.com/breunigs/ingress-intel-total-conversion/blob/gh-pages/NEWS.md).
+[See NEWS.md for detailed changes](https://github.com/jonatkins/ingress-intel-total-conversion/blob/gh-pages/NEWS.md).
 
 ### Firefox
 
