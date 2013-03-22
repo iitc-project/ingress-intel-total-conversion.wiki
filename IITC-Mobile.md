@@ -1,8 +1,5 @@
 <a name="so github wiki doesn't eat the headline"></a>
 
-IITC Mobile (IITCM)
-===================
-
 The mobile app is mainly intended **for smartphones**. It works on tablets and provides the standard desktop UI, which works pretty well. The tablet version is low priority and no patch that impacts the experience on smartphones will be merged.
 
 I don’t have the manpower to both maintain IITC and develop the mobile app. Please contribute and ask interested friends to do so, too. You don’t need to be a programmer to help: adding more details to a bug report, like steps on how to reproduce the problem, are a huge help.
