@@ -1,13 +1,4 @@
 <a name="so github wiki doesn't eat the headline"></a>
-****
-### mirrors added
-I’m sorry gals and guys, but I exceeded my 1GB bandwidth quota after only 15 minutes.
-
-**IITC Mobile:** mirrors have been added and it should work fine as long as you can download it.
-
-**IITC Desktop:** I have an offer for vanilla IITC that should provide everything needed, but it’ll take time to set up. The download links for the script should work and provide you with basic features. Some images may not load. I’ll [post updates to bug #441](https://github.com/breunigs/ingress-intel-total-conversion/issues/441).
-****
-
 Intel Ingress Total Conversion
 ==============================
 
@@ -15,7 +6,7 @@ Intel Ingress Total Conversion
 
 So instead, here’s a userscript that starts from scratch (click to zoom):
 
-[![Screenshot of the total conversion in Le Mans](http://iitc.xs.ee/screenshots/screen_small.png)](http://iitc.xs.ee/screenshots/screen.png)
+[![Screenshot of the total conversion in Le Mans](https://raw.github.com/jonatkins/ingress-intel-total-conversion/master/screenshots/screen_small.png)](https://raw.github.com/jonatkins/ingress-intel-total-conversion/master/screenshots/screen.png)
 
 Features / User Guide
 ---------------------
