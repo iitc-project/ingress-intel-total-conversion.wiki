@@ -175,16 +175,21 @@ IITC can be extended with various plugins. View [the “Plugins” page](Plugins
 The draw tools allow you to draw polylines (i.e. straight lines between a series of points you define), circles and markers on the map. After installing the plugin there will be a button group in the top left corner, near the zoom buttons. Each button is explained in a tooltip when you hover your cursor over it. Unfortunately the usage of the different tools is not consistent, so be sure to read the tooltip description exactly. **Hint:** The circle and polyline tool snap to a portal. So, as long as you hit the circle marker of a portal while drawing, the object will be placed right on top of the portal coordinates, regardless of you zoomlevel. 
 
 ### AP List <a id="pluginsAPListUserGuide"></a>
-The AP List show top 10 portals by AP of either faction on the side bar. 
+The AP List show portals order by AP or EL of either faction on the side bar. 
 
 **Functions:**
 - Caching the list: Zooming in will active this function. Which store portals in the area before zooming in. And count the cached portal in top 10 portals. Moving out of the area or clicking the "↻ R" will clear cached portals.
-- Portal destruction Simulator: Simulating the AP change of other portals when a portal is destroyed. Control by check-box on the left of portal name.
+- Portal destruction Simulator: Simulating the AP change of other portals when a portal is destroyed. Control by check-box on the left of portal name. Hover on "..." at lower left corner give you the summary of selected portals.
+- EL(Effective Level): Calculated from portal current energy, resonators distance, and shields. Let you compare the 'hardness' between portals.
+- Sort by AP or EL: Clicking on the header will sort the list by AP or EL.
 
 **Controls:**
-- Click portal name: select the portal and show portal detail
-- Double click portal name: same as click portal name with zooming to the portal.
-- Hover over portal name: show portal address
-- Hover over AP: show AP breakdown
+- Click portal name: Select the portal and show portal detail
+- Double click portal name: Same as click portal name with zooming to the portal.
+- Hover over portal name: Show portal address
+- Hover over AP: Show AP breakdown
 - Click "↻ R"(if it is showing): Clear cached portals
-- Check-box on the left of portal name: Simulating the destruction of the portal when selected, and change AP of other portals according to the change of links and fields. 
+- Check-box on the left of portal name: Simulating the destruction of the portal when selected, and change AP of other portals according to the change of links and fields
+- Header Check-box: Deselect all selected portals
+- Hover over "...": Show summary of selected portals
+- Click header "AP" or "EL" : Sort by the correspond column
