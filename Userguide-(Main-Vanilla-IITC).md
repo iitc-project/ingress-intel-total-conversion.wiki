@@ -193,3 +193,10 @@ The AP List show portals order by AP or EL of either faction on the side bar.
 - Header Check-box: Deselect all selected portals
 - Hover over "...": Show summary of selected portals
 - Click header "AP" or "EL" : Sort by the correspond column
+
+### Keys <a id="pluginsKeysUserGuide"></a>
+Let you input your portal keys manually and store the count.
+
+**Functions:**
+- Store count of portal keys: Select a portal and click the "+" or "-" below portal image to change your key count. 
+- (Developing)Syncing between different client: Let your store the key count in Dropbox and syncing automatically.
