@@ -3,7 +3,7 @@ First of all, it’s very nice you want to help. There are several equally impor
 - **asking for more information:** Sometimes a bug report contains barely enough information to grasp what’s going on. Ask the reporter for the parts that you believe might be helpful, like the browser used. Similarily, if someone requests a feature make sure the description is accurate. Depending on the request, a concrete proposal on how to display this to the user might be helpful.
 - **finding bugs / regressions:** If you are closer to the development of IITC, it’s usually easier for you to spot misbehaviours or bugs that have been recently introduces. Opening tickets for those, ideally with a step by step guide to reproduce the issue is very helpful.
 - **improving the wiki:** If you believe something is missing, spot mistakes or similar, make a GitHub account and edit the wiki. If you want do to larger changes – like restructuring the user guide – create a new issue and ask first please.
-- **hacking / sending patches:** Of course, if you want to contribute source code to the project that’s fine as well. Please [read HACKING.md for details](https://github.com/jonatkins/ingress-intel-total-conversion/blob/gh-pages/HACKING.md).
+- **hacking / sending patches:** Of course, if you want to contribute source code to the project that’s fine as well. Please [read HACKING.md for details](https://github.com/iitc-project/ingress-intel-total-conversion/blob/master/HACKING.md#hacking).
 
 So far, these people have contributed:
 --------------------------------------
