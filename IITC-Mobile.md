@@ -37,7 +37,7 @@ Download APK
 For **known bugs** and other shortcomings, please [see the **IITCM Roadmap**](IITC Mobile Roadmap). It requires **Android 4.0+**, regardless of what the APK says it supports. Support for older Android versions is not going to be added.
 
 **Mirrors, latest version:**
-- https://www.dropbox.com/sh/fhqrv5rtxumxtzw/LRi-J3QMS6/mobile/IITC-Mobile-latest.apk (should have unlimited Bandwidth)
+- [https://www.dropbox.com/sh/fhqrv5rtxumxtzw/LRi-J3QMS6/mobile/IITC-Mobile-latest.apk](https://bit.ly/3tXpqDJ) (should have unlimited Bandwidth)
 - http://iitcserv2.uphero.com/mobile/IITC-Mobile-latest.apk
 - http://iitc.xs.ee/mobile/IITC-Mobile-latest.apk
 - https://iitcserv.appspot.com/mobile/IITC-Mobile-latest.apk
