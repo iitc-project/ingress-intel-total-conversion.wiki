@@ -30,31 +30,4 @@ How do I…?
 
 Download APK
 ------------
-
-
-**this is alpha quality software**. It eats external battery packs for breakfast, so beware.
-
-For **known bugs** and other shortcomings, please [see the **IITCM Roadmap**](IITC Mobile Roadmap). It requires **Android 4.0+**, regardless of what the APK says it supports. Support for older Android versions is not going to be added.
-
-**Mirrors, latest version:**
-- [https://www.dropbox.com/sh/fhqrv5rtxumxtzw/LRi-J3QMS6/mobile/IITC-Mobile-latest.apk](https://bit.ly/3tXpqDJ) (should have unlimited Bandwidth)
-- http://iitcserv2.uphero.com/mobile/IITC-Mobile-latest.apk
-- http://iitc.xs.ee/mobile/IITC-Mobile-latest.apk
-- https://iitcserv.appspot.com/mobile/IITC-Mobile-latest.apk
-- http://iitcm.code-noobs.org/IITC-Mobile-latest.apk 
--  http://www.mediafire.com/download.php?f70x277mzfx7nlv
-
-I don’t have control over some of the mirrors, so please verify you got the correct APK before installing:
-```
-md5sum ed2304fc7f6aeb38b114329d2eca93e0  IITC-Mobile-latest.apk
-sha1sum 86f004da8d3490172bc28a680d7871361ce0a17c  IITC-Mobile-latest.apk
-```
-Remove the filename to see a list of previous builds.
-
-If you download from iitcm.code-noobs.org, the md5sum and sha1sum will not match, because this apk will be updated more often. The server can be seen as official source.
-
-**Current version:** **v0.2**. It should load a lot faster now. See [see the **IITCM Roadmap**](IITC Mobile Roadmap) for other fixes included in v0.2.
-
-Note that the APK file is basically a specialized browser that loads the Ingress Intel Map and injects IITC. The App bundles the latest [nightly version](Nightly Builds), so the included IITC version is never updated unless you manually re-install. IITCM is currently not automatically build, meaning there is no nightly version available. It’s currently hard to tell which IITC version is used by IITCM.
-
-### [[How to report problems|Reporting Problems]]
+see https://iitc.me/mobile/
